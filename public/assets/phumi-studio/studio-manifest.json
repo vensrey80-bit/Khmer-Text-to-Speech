@@ -1,0 +1,145 @@
+{
+  "source": "https://phu-mi.com/tts/app/",
+  "homepageSource": "https://phu-mi.com/tts/",
+  "fetchedAt": "2026-12-23",
+  "studioDefaults": {
+    "voiceId": "warm_narrator",
+    "speed": 1.0,
+    "loudness": "normal",
+    "gain": 0,
+    "exportFormats": [
+      "wav (original 48 kHz)",
+      "mp3 (192 kbps)"
+    ],
+    "recordingDurationSec": {
+      "min": 3,
+      "max": 30
+    }
+  },
+  "readAloudSamples": {
+    "km": "សួស្ដី! ថ្ងៃនេះ ខ្ញុំចង់ចែករំលែករឿងមួយដែលធ្វើឱ្យខ្ញុំញញឹម។",
+    "en": "Hello! Today I’d like to share a little story about something that made me smile."
+  },
+  "showcaseMp3s": [
+    {
+      "id": "warm_narrator",
+      "voiceName": "Warm narrator",
+      "nameKm": "សុខា (Sokha)",
+      "useKm": "កក់ក្ដៅ · រឿងនិទាន",
+      "useEn": "Warm · Folk tales",
+      "fileName": "warm_narrator.mp3",
+      "sourceUrl": "https://phu-mi.com/tts/brand/home/warm_narrator.mp3",
+      "localUrl": "/assets/phumi-studio/warm_narrator.mp3",
+      "sizeBytes": 29996,
+      "md5": "a17e704cf0df72071838b9ba63d03807",
+      "durationSec": 3.72,
+      "sampleRate": 48000,
+      "channels": 1,
+      "bitrateKbps": 64
+    },
+    {
+      "id": "deep_narrator",
+      "voiceName": "Deep narrator",
+      "nameKm": "ដារា (Dara)",
+      "useKm": "សំឡេងធ្ងន់ · ផ្សាយពាណិជ្ជកម្ម",
+      "useEn": "Deep · Ad reads",
+      "fileName": "deep_narrator.mp3",
+      "sourceUrl": "https://phu-mi.com/tts/brand/home/deep_narrator.mp3",
+      "localUrl": "/assets/phumi-studio/deep_narrator.mp3",
+      "sizeBytes": 47852,
+      "md5": "f1c553b75e7d46d7ddfecb86484f3551",
+      "durationSec": 5.95,
+      "sampleRate": 48000,
+      "channels": 1,
+      "bitrateKbps": 64
+    },
+    {
+      "id": "bright_storyteller",
+      "voiceName": "Bright storyteller",
+      "nameKm": "បុប្ផា (Bopha)",
+      "useKm": "រីករាយ · ពន្យល់មេរៀន",
+      "useEn": "Bright · Lesson explainers",
+      "fileName": "bright_storyteller.mp3",
+      "sourceUrl": "https://phu-mi.com/tts/brand/home/bright_storyteller.mp3",
+      "localUrl": "/assets/phumi-studio/bright_storyteller.mp3",
+      "sizeBytes": 29996,
+      "md5": "21c4cad405d37421294d3ad9406aabf2",
+      "durationSec": 3.72,
+      "sampleRate": 48000,
+      "channels": 1,
+      "bitrateKbps": 64
+    }
+  ],
+  "classicAvatars": [
+    {
+      "name": "sokha",
+      "localUrl": "/assets/phumi-studio/avatars/sokha.svg",
+      "sizeBytes": 840
+    },
+    {
+      "name": "dara",
+      "localUrl": "/assets/phumi-studio/avatars/dara.svg",
+      "sizeBytes": 922
+    },
+    {
+      "name": "bopha",
+      "localUrl": "/assets/phumi-studio/avatars/bopha.svg",
+      "sizeBytes": 982
+    },
+    {
+      "name": "vichea",
+      "localUrl": "/assets/phumi-studio/avatars/vichea.svg",
+      "sizeBytes": 979
+    },
+    {
+      "name": "sophea",
+      "localUrl": "/assets/phumi-studio/avatars/sophea.svg",
+      "sizeBytes": 969
+    },
+    {
+      "name": "rithy",
+      "localUrl": "/assets/phumi-studio/avatars/rithy.svg",
+      "sizeBytes": 937
+    },
+    {
+      "name": "chantha",
+      "localUrl": "/assets/phumi-studio/avatars/chantha.svg",
+      "sizeBytes": 1073
+    },
+    {
+      "name": "malis",
+      "localUrl": "/assets/phumi-studio/avatars/malis.svg",
+      "sizeBytes": 1101
+    },
+    {
+      "name": "piseth",
+      "localUrl": "/assets/phumi-studio/avatars/piseth.svg",
+      "sizeBytes": 963
+    }
+  ],
+  "avatarByVoiceId": {
+    "warm_narrator": "/assets/phumi-studio/avatars/sokha.svg",
+    "deep_narrator": "/assets/phumi-studio/avatars/dara.svg",
+    "bright_storyteller": "/assets/phumi-studio/avatars/bopha.svg",
+    "vichea": "/assets/phumi-studio/avatars/vichea.svg",
+    "sophea": "/assets/phumi-studio/avatars/sophea.svg",
+    "rithy": "/assets/phumi-studio/avatars/rithy.svg",
+    "chantha": "/assets/phumi-studio/avatars/chantha.svg",
+    "malis": "/assets/phumi-studio/avatars/malis.svg",
+    "piseth": "/assets/phumi-studio/avatars/piseth.svg"
+  },
+  "authRequiredEndpoints": [
+    "/tts/auth/studio/templates",
+    "/tts/auth/studio/samples",
+    "/tts/auth/studio/projects",
+    "/tts/auth/voices"
+  ],
+  "notes": {
+    "liveVoiceLibraryCount": 32,
+    "localVoiceLibraryWavCount": 34,
+    "legacyLocalOnlyIds": [
+      "rithy",
+      "vichea"
+    ]
+  }
+}
